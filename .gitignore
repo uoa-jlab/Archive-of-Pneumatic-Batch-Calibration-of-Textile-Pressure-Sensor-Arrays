@@ -1,0 +1,5 @@
+# rebuilt from data/raw/stream.csv.gz.part-* by code/unpack_stream.sh
+data/raw/stream.csv
+.venv/
+__pycache__/
+.DS_Store

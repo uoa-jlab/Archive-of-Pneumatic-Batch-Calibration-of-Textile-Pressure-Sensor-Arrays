@@ -1,0 +1,9 @@
+{
+ "model": "V = V0 + c1*G + c2*G^2 (G in uS), V0 = per-pad zero",
+ "V0_probe_open": 310.0,
+ "c1": 2.6656778887724184,
+ "c2": -9.447395342319497e-05,
+ "clip_mV": 3159,
+ "Rfb": "8.2k",
+ "channel": "ch0 A2(ADC1)-D1"
+}

@@ -1,0 +1,18 @@
+02:56:58 mark: IM_T5v2 start
+02:58:40 mark: IM_T5v2 hold r1 5.0
+02:59:01 mark: IM_T5v2 hold r1 10.0
+02:59:23 mark: IM_T5v2 hold r1 15.0
+02:59:49 mark: IM_T5v2 hold r1 20.0
+03:00:23 mark: IM_T5v2 hold r1 25.0
+03:00:50 mark: IM_T5v2 hold r2 5.0
+03:01:08 mark: IM_T5v2 hold r2 10.0
+03:01:27 mark: IM_T5v2 hold r2 15.0
+03:02:08 mark: IM_T5v2 hold r2 20.0
+03:02:43 mark: IM_T5v2 hold r2 25.0
+03:03:11 mark: IM_T5v2 hold r3 5.0
+03:03:30 mark: IM_T5v2 hold r3 10.0
+03:03:50 mark: IM_T5v2 hold r3 15.0
+03:04:16 mark: IM_T5v2 hold r3 20.0
+03:04:47 mark: IM_T5v2 hold r3 25.0
+03:05:21 mark: IM_T5v2 done
+03:05:21 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.

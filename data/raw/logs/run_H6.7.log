@@ -1,0 +1,25 @@
+06:19:55 mark: H6.7 start preload=3 seq=2,5,10,15,20,25,30,35,40 down=False dwell=15.0
+06:20:47 mark: H6.7 preload 1 done
+06:21:29 mark: H6.7 preload 2 done
+06:23:14 mark: H6.7 preload 3 done
+06:23:34 mark: H6.7 zero before sweep
+06:23:38 mark: H6.7 hold up 2.0
+06:23:53 mark: H6.7 end up 2.0
+06:23:57 mark: H6.7 hold up 5.0
+06:24:12 mark: H6.7 end up 5.0
+06:24:20 mark: H6.7 hold up 10.0
+06:24:35 mark: H6.7 end up 10.0
+06:24:43 mark: H6.7 hold up 15.0
+06:24:58 mark: H6.7 end up 15.0
+06:25:21 mark: H6.7 hold up 20.0
+06:25:37 mark: H6.7 end up 20.0
+06:25:44 mark: H6.7 hold up 25.0
+06:25:59 mark: H6.7 end up 25.0
+06:26:12 mark: H6.7 hold up 30.0
+06:26:28 mark: H6.7 end up 30.0
+06:26:38 mark: H6.7 hold up 35.0
+06:26:53 mark: H6.7 end up 35.0
+06:27:00 mark: H6.7 hold up 40.0
+06:27:15 mark: H6.7 end up 40.0
+06:27:56 mark: H6.7 zero after sweep
+06:27:56 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.

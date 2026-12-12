@@ -1,0 +1,388 @@
+01:10:17 SAY: 秤重。IMADA 上面先清空。
+  zero -0.02 N
+01:10:24 SAY: 請把大托盤和它的軟墊一起放到 IMADA 上。
+01:51:52 SAY: 秤重。IMADA 上面先清空。
+  zero -0.03 N
+01:51:59 SAY: 請把大托盤和它的軟墊一起放到 IMADA 上。
+01:52:23 SAY: 大托盤加軟墊，19 克。請拿下來。
+01:52:29 SAY: 請把小托盤和它的軟墊一起放到 IMADA 上。
+01:52:53 SAY: 小托盤加軟墊，19 克。請拿下來。
+01:53:02 mark: WEIGH trays {"d25": {"N": 0.19, "g": 19.4}, "d20": {"N": 0.19, "g": 19.4}}
+{'d25': {'N': 0.19, 'g': 19.4}, 'd20': {'N': 0.19, 'g': 19.4}}
+01:53:16 mark: W1 start pads=r2c2,r2c4,r3c2,r3c4 reps=3 steps=[('d25', 200), ('d20', 200), ('d25', 500), ('d20', 500), ('d25', 1000)] hold=20.0 rest=20.0
+01:53:16 SAY: 下一格是 R 2，C 2。請用手指輕按一下那一格的位置。
+01:53:24 SAY: 這是 R 1，C 1，不是這一格。
+scripts/lab_tools/.venv/lib/python3.14/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+scripts/lab_tools/.venv/lib/python3.14/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+01:53:31 SAY: 對，就是這一格。
+01:53:34 SAY: 記住這個位置，準備開始。
+01:53:43 SAY: 大托盤，200 克。放上。
+01:54:11 mark: W1 on r2c2 d25 200 rep1 p=4.38
+    r2c2 d25 200 rep1 p=4.38: target +30 mV, max neighbour r1c2 +11  <-- neighbour high: off-centre?
+01:54:31 SAY: 拿起。
+01:54:33 mark: W1 lift r2c2 d25 200 rep1 p=4.38
+scripts/lab_tools/.venv/lib/python3.14/site-packages/numpy/_core/fromnumeric.py:3862: RuntimeWarning: Mean of empty slice
+  return _methods._mean(a, axis=axis, dtype=dtype,
+scripts/lab_tools/.venv/lib/python3.14/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Traceback (most recent call last):
+  File "scripts/lab_tools/run_weights.py", line 160, in <module>
+    weigh(D) if A.cmd == "weigh" else run(D, A.pads.split(","), A.reps, A.tag)
+                                      ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/lab_tools/run_weights.py", line 144, in run
+    while time.time() - t1 < 60 and np.median(tail(D, 0.4), 0)[i] - z[i] > OFF_MV:
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^
+IndexError: invalid index to scalar variable.
+01:55:21 mark: W1b start pads=r2c2,r2c4,r3c2,r3c4 reps=3 steps=[('d25', 200), ('d20', 200), ('d25', 500), ('d20', 500), ('d25', 1000)] hold=20.0 rest=20.0
+01:57:17 SAY: 秤重。IMADA 上面先清空。
+  zero -0.02 N
+01:57:23 SAY: 請把大托盤和它的軟墊一起放到 IMADA 上。
+01:57:42 SAY: 大托盤加軟墊，18 克。請拿下來。
+01:57:49 SAY: 請把小托盤和它的軟墊一起放到 IMADA 上。
+01:58:02 SAY: 小托盤加軟墊，17 克。請拿下來。
+01:58:10 mark: WEIGH trays {"d25": {"N": 0.18, "g": 18.4}, "d20": {"N": 0.17, "g": 17.3}}
+{'d25': {'N': 0.18, 'g': 18.4}, 'd20': {'N': 0.17, 'g': 17.3}}
+01:58:23 mark: W2 start pads=r2c2,r2c4,r3c2,r3c4 reps=3 steps=[('d25', 200), ('d20', 200), ('d25', 500), ('d20', 500), ('d25', 1000)] hold=20.0 rest=20.0
+01:58:23 SAY: 下一格是 R 2，C 2。請用手指輕按一下那一格的位置。
+01:58:31 SAY: 對，就是這一格。
+01:58:34 SAY: 記住這個位置，準備開始。
+01:58:43 SAY: 大托盤，200 克。放上。
+01:59:04 mark: W2 on r2c2 d25 200 rep1 p=4.36
+    r2c2 d25 200 rep1 p=4.36: target +39 mV, max neighbour r2c1 +11  <-- neighbour high: off-centre?
+01:59:24 SAY: 拿起。
+01:59:26 mark: W2 lift r2c2 d25 200 rep1 p=4.36
+01:59:30 mark: W2 off r2c2 d25 200 rep1 p=4.36
+01:59:30 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+01:59:57 SAY: 小托盤，200 克。放上。
+02:00:18 mark: W2 on r2c2 d20 200 rep1 p=6.78
+    r2c2 d20 200 rep1 p=6.78: target +35 mV, max neighbour r2c3 +11  <-- neighbour high: off-centre?
+02:00:38 SAY: 拿起。
+02:00:40 mark: W2 lift r2c2 d20 200 rep1 p=6.78
+02:00:44 mark: W2 off r2c2 d20 200 rep1 p=6.78
+02:00:44 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+02:01:10 SAY: 大托盤，500 克。放上。
+02:01:35 mark: W2 on r2c2 d25 500 rep1 p=10.35
+    r2c2 d25 500 rep1 p=10.35: target +76 mV, max neighbour r2c1 +16
+02:01:55 SAY: 拿起。
+02:01:58 mark: W2 lift r2c2 d25 500 rep1 p=10.35
+02:02:00 mark: W2 off r2c2 d25 500 rep1 p=10.35
+02:02:20 SAY: 小托盤，500 克。放上。
+02:02:41 mark: W2 on r2c2 d20 500 rep1 p=16.15
+    r2c2 d20 500 rep1 p=16.15: target +115 mV, max neighbour r2c3 +13
+02:03:01 SAY: 拿起。
+02:03:03 mark: W2 lift r2c2 d20 500 rep1 p=16.15
+02:03:06 mark: W2 off r2c2 d20 500 rep1 p=16.15
+02:03:26 SAY: 大托盤，1000 克。放上。
+02:03:50 mark: W2 on r2c2 d25 1000 rep1 p=20.34
+    r2c2 d25 1000 rep1 p=20.34: target +188 mV, max neighbour r2c0 +24
+02:04:10 SAY: 拿起。
+02:04:12 mark: W2 lift r2c2 d25 1000 rep1 p=20.34
+02:04:15 mark: W2 off r2c2 d25 1000 rep1 p=20.34
+02:04:36 SAY: 大托盤，200 克。放上。
+02:07:40 SAY: 等太久了，這一步跳過。
+02:07:44 mark: W2 skip r2c2 d25 200 rep2
+02:07:44 SAY: 小托盤，200 克。放上。
+02:09:44 mark: W2 on r2c2 d20 200 rep2 p=6.78
+    r2c2 d20 200 rep2 p=6.78: target +27 mV, max neighbour r0c2 +5
+02:10:04 SAY: 拿起。
+02:10:06 mark: W2 lift r2c2 d20 200 rep2 p=6.78
+02:10:18 mark: W2 off r2c2 d20 200 rep2 p=6.78
+02:10:38 SAY: 大托盤，500 克。放上。
+02:10:54 mark: W2 on r2c2 d25 500 rep2 p=10.35
+    r2c2 d25 500 rep2 p=10.35: target +38 mV, max neighbour r2c1 +21  <-- neighbour high: off-centre?
+02:11:14 SAY: 拿起。
+02:11:16 mark: W2 lift r2c2 d25 500 rep2 p=10.35
+02:11:19 mark: W2 off r2c2 d25 500 rep2 p=10.35
+02:11:19 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+02:11:46 SAY: 小托盤，500 克。放上。
+02:15:05 SAY: 秤重。IMADA 上面先清空。
+  zero -0.03 N
+02:15:12 SAY: 請把大托盤和水袋一起放到 IMADA 上。
+02:15:24 SAY: 大托盤加水袋，30 克。請拿下來。
+02:15:30 mark: WEIGH weights_waterbag_mass.json {"d25": {"N": 0.29, "g": 29.6}}
+{'d25': {'N': 0.29, 'g': 29.6}}
+02:15:42 mark: W3 start pads=r2c2 reps=2 steps=[('d25', 200), ('d25', 500), ('d25', 1000)] mass_file=weights_waterbag_mass.json hold=20.0 rest=20.0
+02:15:42 SAY: 下一格是 R 2，C 2。請用手指輕按一下那一格的位置。
+02:15:52 SAY: 對，就是這一格。
+02:15:55 SAY: 記住這個位置，準備開始。
+02:16:04 SAY: 大托盤，200 克。放上。
+02:16:17 mark: W3 on r2c2 d25 200 rep1 p=4.59
+    r2c2 d25 200 rep1 p=4.59: target +38 mV, max neighbour r2c1 +24  <-- neighbour high: off-centre?
+02:16:37 SAY: 拿起。
+02:16:39 mark: W3 lift r2c2 d25 200 rep1 p=4.59
+02:16:41 mark: W3 off r2c2 d25 200 rep1 p=4.59
+02:16:41 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+02:17:08 SAY: 大托盤，500 克。放上。
+02:17:27 mark: W3 on r2c2 d25 500 rep1 p=10.58
+    r2c2 d25 500 rep1 p=10.58: target +181 mV, max neighbour r2c1 +44
+02:17:47 SAY: 拿起。
+02:17:49 mark: W3 lift r2c2 d25 500 rep1 p=10.58
+02:17:51 mark: W3 off r2c2 d25 500 rep1 p=10.58
+02:18:11 SAY: 大托盤，1000 克。放上。
+02:18:22 mark: W3 on r2c2 d25 1000 rep1 p=20.56
+    r2c2 d25 1000 rep1 p=20.56: target +406 mV, max neighbour r2c1 +55
+02:18:42 SAY: 拿起。
+02:18:45 mark: W3 lift r2c2 d25 1000 rep1 p=20.56
+02:18:47 mark: W3 off r2c2 d25 1000 rep1 p=20.56
+02:19:07 SAY: 大托盤，200 克。放上。
+02:19:46 mark: W3 on r2c2 d25 200 rep2 p=4.59
+    r2c2 d25 200 rep2 p=4.59: target +21 mV, max neighbour r2c1 +14  <-- neighbour high: off-centre?
+02:20:06 SAY: 拿起。
+02:20:08 mark: W3 lift r2c2 d25 200 rep2 p=4.59
+02:20:12 mark: W3 off r2c2 d25 200 rep2 p=4.59
+02:20:12 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+02:20:38 SAY: 大托盤，500 克。放上。
+02:20:49 mark: W3 on r2c2 d25 500 rep2 p=10.58
+    r2c2 d25 500 rep2 p=10.58: target +105 mV, max neighbour r2c1 +51  <-- neighbour high: off-centre?
+02:21:09 SAY: 拿起。
+02:21:11 mark: W3 lift r2c2 d25 500 rep2 p=10.58
+02:21:13 mark: W3 off r2c2 d25 500 rep2 p=10.58
+02:21:13 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+02:21:40 SAY: 大托盤，1000 克。放上。
+02:21:55 mark: W3 on r2c2 d25 1000 rep2 p=20.56
+    r2c2 d25 1000 rep2 p=20.56: target +850 mV, max neighbour r2c1 +71
+02:22:15 SAY: 拿起。
+02:22:17 mark: W3 lift r2c2 d25 1000 rep2 p=20.56
+02:22:20 mark: W3 off r2c2 d25 1000 rep2 p=20.56
+02:22:40 SAY: R 2，C 2 完成。
+02:22:43 mark: W3 done minutes=7.0 placements=6
+02:22:43 SAY: 砝碼實驗 W3 全部完成，一共 7 分鐘。
+02:35:15 SAY: 秤重。IMADA 上面先清空。
+  zero -0.03 N
+02:35:23 SAY: 請把大托盤和凝膠墊一起放到 IMADA 上。
+02:38:06 SAY: 秤重。IMADA 上面先清空。
+  zero -0.03 N
+02:38:13 SAY: 請把大托盤和凝膠墊一起放到 IMADA 上。
+02:38:25 SAY: 大托盤加凝膠墊，17 克。請拿下來。
+02:38:32 mark: WEIGH weights_gel_mass.json {"d25": {"N": 0.17, "g": 17.3}}
+{'d25': {'N': 0.17, 'g': 17.3}}
+02:38:43 mark: W4 start pads=r2c2 reps=2 steps=[('d25', 200), ('d25', 500), ('d25', 1000)] mass_file=weights_gel_mass.json hold=20.0 rest=20.0
+02:38:43 SAY: 下一格是 R 2，C 2。請用手指輕按一下那一格的位置。
+02:38:51 SAY: 對，就是這一格。
+02:38:54 SAY: 記住這個位置，準備開始。
+02:39:03 SAY: 大托盤，200 克。放上。
+02:39:17 mark: W4 on r2c2 d25 200 rep1 p=4.34
+    r2c2 d25 200 rep1 p=4.34: target +100 mV, max neighbour r2c1 +23
+02:39:37 SAY: 拿起。
+02:39:39 mark: W4 lift r2c2 d25 200 rep1 p=4.34
+02:39:43 mark: W4 off r2c2 d25 200 rep1 p=4.34
+02:40:03 SAY: 大托盤，500 克。放上。
+02:40:14 mark: W4 on r2c2 d25 500 rep1 p=10.33
+    r2c2 d25 500 rep1 p=10.33: target +229 mV, max neighbour r2c1 +28
+02:40:34 SAY: 拿起。
+02:40:36 mark: W4 lift r2c2 d25 500 rep1 p=10.33
+02:40:41 mark: W4 off r2c2 d25 500 rep1 p=10.33
+02:41:01 SAY: 大托盤，1000 克。放上。
+02:41:08 mark: W4 on r2c2 d25 1000 rep1 p=20.32
+    r2c2 d25 1000 rep1 p=20.32: target +769 mV, max neighbour r2c1 +31
+02:41:28 SAY: 拿起。
+02:41:30 mark: W4 lift r2c2 d25 1000 rep1 p=20.32
+02:41:34 mark: W4 off r2c2 d25 1000 rep1 p=20.32
+02:41:54 SAY: 大托盤，200 克。放上。
+02:42:09 mark: W4 on r2c2 d25 200 rep2 p=4.34
+    r2c2 d25 200 rep2 p=4.34: target +33 mV, max neighbour r2c1 +14  <-- neighbour high: off-centre?
+02:42:29 SAY: 拿起。
+02:42:31 mark: W4 lift r2c2 d25 200 rep2 p=4.34
+02:42:35 mark: W4 off r2c2 d25 200 rep2 p=4.34
+02:42:35 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+02:43:01 SAY: 大托盤，500 克。放上。
+02:43:09 mark: W4 on r2c2 d25 500 rep2 p=10.33
+    r2c2 d25 500 rep2 p=10.33: target +181 mV, max neighbour r2c1 +28
+02:43:29 SAY: 拿起。
+02:43:31 mark: W4 lift r2c2 d25 500 rep2 p=10.33
+02:43:35 mark: W4 off r2c2 d25 500 rep2 p=10.33
+02:43:55 SAY: 大托盤，1000 克。放上。
+02:44:03 mark: W4 on r2c2 d25 1000 rep2 p=20.32
+    r2c2 d25 1000 rep2 p=20.32: target +790 mV, max neighbour r2c1 +24
+02:44:23 SAY: 拿起。
+02:44:26 mark: W4 lift r2c2 d25 1000 rep2 p=20.32
+02:44:29 mark: W4 off r2c2 d25 1000 rep2 p=20.32
+02:44:49 SAY: R 2，C 2 完成。
+02:44:52 mark: W4 done minutes=6.2 placements=6
+02:44:52 SAY: 砝碼實驗 W4 全部完成，一共 6 分鐘。
+02:45:11 mark: W5 start keep_tray=True pads=r2c4,r3c2,r3c4,r2c2 reps=3 steps=[('d25', 200), ('d25', 500), ('d25', 1000)] mass_file=weights_gel_mass.json hold=20.0 rest=40.0
+02:45:11 SAY: 下一格是 R 2，C 4。請用手指輕按一下那一格的位置。
+02:45:24 SAY: 對，就是這一格。
+02:45:27 SAY: 請把大托盤對準這一格放好，托盤一直留著，之後只放砝碼、只拿砝碼。放好後把手移開。
+02:45:53 SAY: 200 克，輕輕放進托盤。
+02:46:01 mark: W5 on r2c4 d25 200 rep1 p=4.34
+    r2c4 d25 200 rep1 p=4.34: target +46 mV, max neighbour r2c3 +13  <-- neighbour high: off-centre?
+02:46:21 SAY: 拿起砝碼。
+02:46:23 mark: W5 lift r2c4 d25 200 rep1 p=4.34
+02:46:27 mark: W5 off r2c4 d25 200 rep1 p=4.34
+02:46:27 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+02:47:14 SAY: 500 克，輕輕放進托盤。
+02:47:22 mark: W5 on r2c4 d25 500 rep1 p=10.33
+    r2c4 d25 500 rep1 p=10.33: target +125 mV, max neighbour r2c3 +21
+02:47:42 SAY: 拿起砝碼。
+02:47:44 mark: W5 lift r2c4 d25 500 rep1 p=10.33
+02:47:48 mark: W5 off r2c4 d25 500 rep1 p=10.33
+02:48:28 SAY: 1000 克，輕輕放進托盤。
+02:48:37 mark: W5 on r2c4 d25 1000 rep1 p=20.32
+    r2c4 d25 1000 rep1 p=20.32: target +831 mV, max neighbour r2c5 +32
+02:48:57 SAY: 拿起砝碼。
+02:48:59 mark: W5 lift r2c4 d25 1000 rep1 p=20.32
+02:49:02 mark: W5 off r2c4 d25 1000 rep1 p=20.32
+02:49:42 SAY: 200 克，輕輕放進托盤。
+02:49:51 mark: W5 on r2c4 d25 200 rep2 p=4.34
+    r2c4 d25 200 rep2 p=4.34: target +23 mV, max neighbour r2c3 +13  <-- neighbour high: off-centre?
+02:50:11 SAY: 拿起砝碼。
+02:50:13 mark: W5 lift r2c4 d25 200 rep2 p=4.34
+02:50:16 mark: W5 off r2c4 d25 200 rep2 p=4.34
+02:50:16 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+02:51:03 SAY: 500 克，輕輕放進托盤。
+02:51:11 mark: W5 on r2c4 d25 500 rep2 p=10.33
+    r2c4 d25 500 rep2 p=10.33: target +88 mV, max neighbour r2c3 +22
+02:51:31 SAY: 拿起砝碼。
+02:51:33 mark: W5 lift r2c4 d25 500 rep2 p=10.33
+02:51:36 mark: W5 off r2c4 d25 500 rep2 p=10.33
+02:52:16 SAY: 1000 克，輕輕放進托盤。
+02:52:23 mark: W5 on r2c4 d25 1000 rep2 p=20.32
+    r2c4 d25 1000 rep2 p=20.32: target +877 mV, max neighbour r2c3 +44
+02:52:44 SAY: 拿起砝碼。
+02:52:46 mark: W5 lift r2c4 d25 1000 rep2 p=20.32
+02:52:49 mark: W5 off r2c4 d25 1000 rep2 p=20.32
+02:53:29 SAY: 200 克，輕輕放進托盤。
+02:56:33 SAY: 等太久了，這一步跳過。
+02:56:37 mark: W5 skip r2c4 d25 200 rep3
+02:56:37 SAY: 500 克，輕輕放進托盤。
+02:56:46 mark: W5 on r2c4 d25 500 rep3 p=10.33
+    r2c4 d25 500 rep3 p=10.33: target +71 mV, max neighbour r2c1 +13
+02:57:06 SAY: 拿起砝碼。
+02:57:08 mark: W5 lift r2c4 d25 500 rep3 p=10.33
+02:57:11 mark: W5 off r2c4 d25 500 rep3 p=10.33
+02:57:51 SAY: 1000 克，輕輕放進托盤。
+02:57:57 mark: W5 on r2c4 d25 1000 rep3 p=20.32
+    r2c4 d25 1000 rep3 p=20.32: target +852 mV, max neighbour r2c3 +49
+02:58:17 SAY: 拿起砝碼。
+02:58:20 mark: W5 lift r2c4 d25 1000 rep3 p=20.32
+02:58:22 mark: W5 off r2c4 d25 1000 rep3 p=20.32
+02:58:45 mark: W5b start keep_tray=True pads=r3c2,r3c4,r2c2 reps=3 steps=[('d25', 500), ('d25', 1000)] mass_file=weights_gel_mass.json hold=20.0 rest=40.0
+02:58:45 SAY: 下一格是 R 3，C 2。請用手指輕按一下那一格的位置。
+02:59:18 SAY: 這是 R 3，C 1，不是這一格。
+02:59:24 SAY: 對，就是這一格。
+02:59:27 SAY: 請把大托盤對準這一格放好，托盤一直留著，之後只放砝碼、只拿砝碼。放好後把手移開。
+02:59:52 SAY: 500 克，輕輕放進托盤。
+03:00:00 mark: W5b on r3c2 d25 500 rep1 p=10.33
+    r3c2 d25 500 rep1 p=10.33: target +72 mV, max neighbour r3c1 +20  <-- neighbour high: off-centre?
+03:00:20 SAY: 拿起砝碼。
+03:00:23 mark: W5b lift r3c2 d25 500 rep1 p=10.33
+03:00:25 mark: W5b off r3c2 d25 500 rep1 p=10.33
+03:00:25 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+03:01:12 SAY: 1000 克，輕輕放進托盤。
+03:01:20 mark: W5b on r3c2 d25 1000 rep1 p=20.32
+    r3c2 d25 1000 rep1 p=20.32: target +479 mV, max neighbour r3c1 +35
+03:01:40 SAY: 拿起砝碼。
+03:01:43 mark: W5b lift r3c2 d25 1000 rep1 p=20.32
+03:01:45 mark: W5b off r3c2 d25 1000 rep1 p=20.32
+03:02:25 SAY: 500 克，輕輕放進托盤。
+03:02:33 mark: W5b on r3c2 d25 500 rep2 p=10.33
+    r3c2 d25 500 rep2 p=10.33: target +50 mV, max neighbour r3c1 +29  <-- neighbour high: off-centre?
+03:02:53 SAY: 拿起砝碼。
+03:02:55 mark: W5b lift r3c2 d25 500 rep2 p=10.33
+03:02:59 mark: W5b off r3c2 d25 500 rep2 p=10.33
+03:02:59 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+03:03:46 SAY: 1000 克，輕輕放進托盤。
+03:03:53 mark: W5b on r3c2 d25 1000 rep2 p=20.32
+    r3c2 d25 1000 rep2 p=20.32: target +422 mV, max neighbour r3c1 +51
+03:04:13 SAY: 拿起砝碼。
+03:04:16 mark: W5b lift r3c2 d25 1000 rep2 p=20.32
+03:04:21 mark: W5b off r3c2 d25 1000 rep2 p=20.32
+03:05:01 SAY: 500 克，輕輕放進托盤。
+03:05:09 mark: W5b on r3c2 d25 500 rep3 p=10.33
+    r3c2 d25 500 rep3 p=10.33: target +50 mV, max neighbour r3c1 +24  <-- neighbour high: off-centre?
+03:05:29 SAY: 拿起砝碼。
+03:05:31 mark: W5b lift r3c2 d25 500 rep3 p=10.33
+03:05:34 mark: W5b off r3c2 d25 500 rep3 p=10.33
+03:05:34 SAY: 旁邊那一格也有反應，下一次放的時候請對準中心。
+03:06:20 SAY: 1000 克，輕輕放進托盤。
+03:06:28 mark: W5b on r3c2 d25 1000 rep3 p=20.32
+    r3c2 d25 1000 rep3 p=20.32: target +424 mV, max neighbour r3c1 +39
+03:06:48 SAY: 拿起砝碼。
+03:06:51 mark: W5b lift r3c2 d25 1000 rep3 p=20.32
+03:06:53 mark: W5b off r3c2 d25 1000 rep3 p=20.32
+03:07:33 SAY: R 3，C 2 完成。請把托盤拿起來。
+03:07:39 SAY: 下一格是 R 3，C 4。請用手指輕按一下那一格的位置。
+03:07:50 SAY: 對，就是這一格。
+03:07:53 SAY: 請把大托盤對準這一格放好，托盤一直留著，之後只放砝碼、只拿砝碼。放好後把手移開。
+03:08:18 SAY: 500 克，輕輕放進托盤。
+03:08:26 mark: W5b on r3c4 d25 500 rep1 p=10.33
+    r3c4 d25 500 rep1 p=10.33: target +153 mV, max neighbour r3c5 +20
+03:08:46 SAY: 拿起砝碼。
+03:08:49 mark: W5b lift r3c4 d25 500 rep1 p=10.33
+03:08:51 mark: W5b off r3c4 d25 500 rep1 p=10.33
+03:09:31 SAY: 1000 克，輕輕放進托盤。
+03:09:39 mark: W5b on r3c4 d25 1000 rep1 p=20.32
+    r3c4 d25 1000 rep1 p=20.32: target +812 mV, max neighbour r3c5 +31
+03:09:59 SAY: 拿起砝碼。
+03:10:01 mark: W5b lift r3c4 d25 1000 rep1 p=20.32
+03:10:05 mark: W5b off r3c4 d25 1000 rep1 p=20.32
+03:10:45 SAY: 500 克，輕輕放進托盤。
+03:10:53 mark: W5b on r3c4 d25 500 rep2 p=10.33
+    r3c4 d25 500 rep2 p=10.33: target +105 mV, max neighbour r3c5 +11
+03:11:13 SAY: 拿起砝碼。
+03:11:16 mark: W5b lift r3c4 d25 500 rep2 p=10.33
+03:11:20 mark: W5b off r3c4 d25 500 rep2 p=10.33
+03:12:00 SAY: 1000 克，輕輕放進托盤。
+03:12:09 mark: W5b on r3c4 d25 1000 rep2 p=20.32
+    r3c4 d25 1000 rep2 p=20.32: target +844 mV, max neighbour r3c5 +28
+03:12:29 SAY: 拿起砝碼。
+03:12:32 mark: W5b lift r3c4 d25 1000 rep2 p=20.32
+03:12:34 mark: W5b off r3c4 d25 1000 rep2 p=20.32
+03:13:14 SAY: 500 克，輕輕放進托盤。
+03:13:23 mark: W5b on r3c4 d25 500 rep3 p=10.33
+    r3c4 d25 500 rep3 p=10.33: target +102 mV, max neighbour r3c6 +12
+03:13:43 SAY: 拿起砝碼。
+03:13:46 mark: W5b lift r3c4 d25 500 rep3 p=10.33
+03:13:48 mark: W5b off r3c4 d25 500 rep3 p=10.33
+03:14:28 SAY: 1000 克，輕輕放進托盤。
+03:14:37 mark: W5b on r3c4 d25 1000 rep3 p=20.32
+    r3c4 d25 1000 rep3 p=20.32: target +834 mV, max neighbour r3c5 +28
+03:14:57 SAY: 拿起砝碼。
+03:15:00 mark: W5b lift r3c4 d25 1000 rep3 p=20.32
+03:15:02 mark: W5b off r3c4 d25 1000 rep3 p=20.32
+03:15:42 SAY: R 3，C 4 完成。請把托盤拿起來。
+03:15:47 SAY: 下一格是 R 2，C 2。請用手指輕按一下那一格的位置。
+03:16:10 SAY: 對，就是這一格。
+03:16:13 SAY: 請把大托盤對準這一格放好，托盤一直留著，之後只放砝碼、只拿砝碼。放好後把手移開。
+03:16:39 SAY: 500 克，輕輕放進托盤。
+03:16:46 mark: W5b on r2c2 d25 500 rep1 p=10.33
+    r2c2 d25 500 rep1 p=10.33: target +169 mV, max neighbour r2c0 +9
+03:17:06 SAY: 拿起砝碼。
+03:17:08 mark: W5b lift r2c2 d25 500 rep1 p=10.33
+03:17:11 mark: W5b off r2c2 d25 500 rep1 p=10.33
+03:17:51 SAY: 1000 克，輕輕放進托盤。
+03:18:00 mark: W5b on r2c2 d25 1000 rep1 p=20.32
+    r2c2 d25 1000 rep1 p=20.32: target +574 mV, max neighbour r2c3 +15
+03:18:20 SAY: 拿起砝碼。
+03:18:23 mark: W5b lift r2c2 d25 1000 rep1 p=20.32
+03:18:25 mark: W5b off r2c2 d25 1000 rep1 p=20.32
+03:19:05 SAY: 500 克，輕輕放進托盤。
+03:19:12 mark: W5b on r2c2 d25 500 rep2 p=10.33
+    r2c2 d25 500 rep2 p=10.33: target +130 mV, max neighbour r3c2 +10
+03:19:32 SAY: 拿起砝碼。
+03:19:35 mark: W5b lift r2c2 d25 500 rep2 p=10.33
+03:19:37 mark: W5b off r2c2 d25 500 rep2 p=10.33
+03:20:17 SAY: 1000 克，輕輕放進托盤。
+03:20:23 mark: W5b on r2c2 d25 1000 rep2 p=20.32
+    r2c2 d25 1000 rep2 p=20.32: target +585 mV, max neighbour r2c3 +14
+03:20:43 SAY: 拿起砝碼。
+03:20:46 mark: W5b lift r2c2 d25 1000 rep2 p=20.32
+03:20:48 mark: W5b off r2c2 d25 1000 rep2 p=20.32
+03:21:28 SAY: 500 克，輕輕放進托盤。
+03:21:36 mark: W5b on r2c2 d25 500 rep3 p=10.33
+    r2c2 d25 500 rep3 p=10.33: target +132 mV, max neighbour r3c2 +11
+03:21:56 SAY: 拿起砝碼。
+03:21:58 mark: W5b lift r2c2 d25 500 rep3 p=10.33
+03:22:00 mark: W5b off r2c2 d25 500 rep3 p=10.33
+03:22:40 SAY: 1000 克，輕輕放進托盤。
+03:22:47 mark: W5b on r2c2 d25 1000 rep3 p=20.32
+    r2c2 d25 1000 rep3 p=20.32: target +600 mV, max neighbour r2c3 +17
+03:23:07 SAY: 拿起砝碼。
+03:23:09 mark: W5b lift r2c2 d25 1000 rep3 p=20.32
+03:24:10 mark: W5b off r2c2 d25 1000 rep3 p=20.32
+03:24:50 SAY: R 2，C 2 完成。請把托盤拿起來。
+03:24:55 mark: W5b done minutes=26.2 placements=18
+03:24:55 SAY: 砝碼實驗 W5b 全部完成，一共 26 分鐘。

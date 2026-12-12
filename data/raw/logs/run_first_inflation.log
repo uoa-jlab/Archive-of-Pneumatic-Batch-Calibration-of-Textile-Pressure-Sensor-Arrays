@@ -1,0 +1,11 @@
+04:18:41 mark: S2 first inflation start (h=11.7mm, blocks 20+5)
+04:18:41 mark: A sanity gauge5
+04:18:50   target gauge 5 -> stable=True in 8.8s at 4.94
+04:19:05 mark: B leak test gauge10
+04:19:12   target gauge 10 -> stable=True in 7.1s at 10.05
+04:19:23 mark: B control stopped (intake closed), watching 60 s
+04:20:23   leak: 10.15 -> 46.57 gauge kPa in 60 s (-36.42 kPa/min)
+04:20:23 mark: B leak result 10.15->46.57 kPa/60s
+04:20:23 mark: C cycle 1 up gauge40
+04:20:23 mark: ABORT runaway: hard ceiling: 50.0 kPa
+04:20:23 ABORT hard ceiling: 50.0 kPa

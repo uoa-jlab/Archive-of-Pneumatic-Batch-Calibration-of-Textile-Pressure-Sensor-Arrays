@@ -1,0 +1,18 @@
+22:57:13 mark: IM_M3 start
+22:59:52 mark: IM_M3 hold r1 5.0
+23:00:11 mark: IM_M3 hold r1 10.0
+23:00:44 mark: IM_M3 hold r1 20.0
+23:01:09 mark: IM_M3 hold r1 30.0
+23:01:39 mark: IM_M3 hold r1 40.0
+23:02:12 mark: IM_M3 hold r2 5.0
+23:02:31 mark: IM_M3 hold r2 10.0
+23:03:14 mark: IM_M3 hold r2 20.0
+23:03:54 mark: IM_M3 hold r2 30.0
+23:04:21 mark: IM_M3 hold r2 40.0
+23:04:52 mark: IM_M3 hold r3 5.0
+23:05:10 mark: IM_M3 hold r3 10.0
+23:06:01 mark: IM_M3 hold r3 20.0
+23:06:26 mark: IM_M3 hold r3 30.0
+23:06:54 mark: IM_M3 hold r3 40.0
+23:07:32 mark: IM_M3 done
+23:07:32 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.

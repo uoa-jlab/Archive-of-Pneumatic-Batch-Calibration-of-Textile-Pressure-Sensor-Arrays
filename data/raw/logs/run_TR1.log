@@ -1,0 +1,34 @@
+03:55:32 mark: TR1 start preload=8 seq=2,4,6,8,10,12.5,15,17.5,20,22.5,25 down=False dwell=15.0
+03:56:23 mark: TR1 preload 1 done
+03:57:21 mark: TR1 preload 2 done
+03:58:09 mark: TR1 preload 3 done
+03:58:55 mark: TR1 preload 4 done
+03:59:52 mark: TR1 preload 5 done
+04:00:26 mark: TR1 preload 6 done
+04:01:08 mark: TR1 preload 7 done
+04:02:03 mark: TR1 preload 8 done
+04:02:23 mark: TR1 zero before sweep
+04:02:28 mark: TR1 hold up 2.0
+04:02:43 mark: TR1 end up 2.0
+04:02:46 mark: TR1 hold up 4.0
+04:03:01 mark: TR1 end up 4.0
+04:03:04 mark: TR1 hold up 6.0
+04:03:19 mark: TR1 end up 6.0
+04:03:23 mark: TR1 hold up 8.0
+04:03:38 mark: TR1 end up 8.0
+04:03:41 mark: TR1 hold up 10.0
+04:03:56 mark: TR1 end up 10.0
+04:04:00 mark: TR1 hold up 12.5
+04:04:15 mark: TR1 end up 12.5
+04:04:18 mark: TR1 hold up 15.0
+04:04:33 mark: TR1 end up 15.0
+04:04:36 mark: TR1 hold up 17.5
+04:04:51 mark: TR1 end up 17.5
+04:04:58 mark: TR1 hold up 20.0
+04:05:13 mark: TR1 end up 20.0
+04:05:39 mark: TR1 hold up 22.5
+04:05:54 mark: TR1 end up 22.5
+04:06:04 mark: TR1 hold up 25.0
+04:06:19 mark: TR1 end up 25.0
+04:06:51 mark: TR1 zero after sweep
+04:06:51 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.

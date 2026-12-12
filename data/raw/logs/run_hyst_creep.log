@@ -1,0 +1,47 @@
+08:04:49 mark: HY6.7 start preload=3 seq=5,8,12,16,20,25,30,35,40 down=True dwell=15.0
+08:05:47 mark: HY6.7 preload 1 done
+08:06:39 mark: HY6.7 preload 2 done
+08:07:19 mark: HY6.7 preload 3 done
+08:07:39 mark: HY6.7 zero before sweep
+08:07:50 mark: HY6.7 hold up 5.0
+08:08:06 mark: HY6.7 end up 5.0
+08:08:09 mark: HY6.7 hold up 8.0
+08:08:24 mark: HY6.7 end up 8.0
+08:08:30 mark: HY6.7 hold up 12.0
+08:08:45 mark: HY6.7 end up 12.0
+08:08:49 mark: HY6.7 hold up 16.0
+08:09:04 mark: HY6.7 end up 16.0
+08:09:09 mark: HY6.7 hold up 20.0
+08:09:24 mark: HY6.7 end up 20.0
+08:09:27 mark: HY6.7 hold up 25.0
+08:09:43 mark: HY6.7 end up 25.0
+08:09:50 mark: HY6.7 hold up 30.0
+08:10:05 mark: HY6.7 end up 30.0
+08:10:08 mark: HY6.7 hold up 35.0
+08:10:24 mark: HY6.7 end up 35.0
+08:10:44 mark: HY6.7 hold up 40.0
+08:10:59 mark: HY6.7 end up 40.0
+08:11:06 mark: HY6.7 hold down 35.0
+08:11:21 mark: HY6.7 end down 35.0
+08:11:53 mark: HY6.7 hold down 30.0
+08:12:09 mark: HY6.7 end down 30.0
+08:12:17 mark: HY6.7 hold down 25.0
+08:12:32 mark: HY6.7 end down 25.0
+08:12:40 mark: HY6.7 hold down 20.0
+08:12:55 mark: HY6.7 end down 20.0
+08:13:02 mark: HY6.7 hold down 16.0
+08:13:18 mark: HY6.7 end down 16.0
+08:13:21 mark: HY6.7 hold down 12.0
+08:13:36 mark: HY6.7 end down 12.0
+08:13:43 mark: HY6.7 hold down 8.0
+08:13:59 mark: HY6.7 end down 8.0
+08:14:03 mark: HY6.7 hold down 5.0
+08:14:18 mark: HY6.7 end down 5.0
+08:14:52 mark: HY6.7 zero after sweep
+08:14:52 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.
+08:15:10 mark: CR6.7 creep start 20.0
+08:20:11 mark: CR6.7 creep end
+08:20:33 mark: CR6.7 recovery start
+08:25:33 mark: CR6.7 recovery end
+08:25:33 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.
+ALL_DONE

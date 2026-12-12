@@ -1,0 +1,23 @@
+06:30:44 mark: H16.7 start preload=3 seq=2,5,10,15,20,25,30,35,40 down=False dwell=15.0
+06:32:00 mark: H16.7 preload 1 done
+06:32:59 mark: H16.7 preload 2 done
+06:33:50 mark: H16.7 preload 3 done
+06:34:10 mark: H16.7 zero before sweep
+06:34:15 mark: H16.7 hold up 2.0
+06:34:30 mark: H16.7 end up 2.0
+06:34:36 mark: H16.7 hold up 5.0
+06:34:51 mark: H16.7 end up 5.0
+06:34:55 mark: H16.7 hold up 10.0
+06:35:11 mark: H16.7 end up 10.0
+06:35:20 mark: H16.7 hold up 15.0
+06:35:35 mark: H16.7 end up 15.0
+06:35:39 mark: H16.7 hold up 20.0
+06:35:54 mark: H16.7 end up 20.0
+06:35:59 mark: H16.7 hold up 25.0
+06:36:14 mark: H16.7 end up 25.0
+06:36:24 mark: H16.7 hold up 30.0
+06:36:40 mark: H16.7 end up 30.0
+06:36:45 mark: H16.7 hold up 35.0
+06:37:00 mark: H16.7 end up 35.0
+06:37:06 mark: H16.7 ABORT runaway: hard ceiling: 46.328 kPa (valve_open=False)
+06:37:06 ABORT hard ceiling: 46.328 kPa (valve_open=False) -> operator: compressor OFF + vent

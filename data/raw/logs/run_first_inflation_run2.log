@@ -1,0 +1,51 @@
+04:31:49 mark: S2 first inflation start (h=11.7mm, blocks 20+5)
+04:31:49 mark: A sanity gauge5
+04:32:03   target gauge 5 -> stable=True in 14.2s at 4.94
+04:32:18 mark: B leak test gauge10
+04:32:21   target gauge 10 -> stable=True in 3.4s at 9.99
+04:32:32 mark: B retarget baseline, watching natural leak 60 s
+04:33:32   leak-down to 0.27 gauge in 60.0s
+04:33:32   leak: 9.83 -> 0.27 gauge kPa in 60 s (9.56 kPa/min)
+04:33:32 mark: B leak result 9.83->0.27 kPa/60s
+04:33:32 mark: C cycle 1 up gauge40
+04:34:12   target gauge 40 -> stable=True in 39.5s at 40.19
+04:34:24 mark: C cycle 1 down
+04:34:49   leak-down to 0.49 gauge in 24.9s
+04:34:49 mark: C cycle 2 up gauge40
+04:35:13   target gauge 40 -> stable=True in 24.0s at 39.75
+04:35:25 mark: C cycle 2 down
+04:35:50   leak-down to 0.49 gauge in 24.8s
+04:35:50 mark: C cycle 3 up gauge40
+04:36:05   target gauge 40 -> stable=True in 14.6s at 39.91
+04:36:17 mark: C cycle 3 down
+04:36:42   leak-down to 0.49 gauge in 24.9s
+04:36:42 mark: C cycle 4 up gauge40
+04:37:08   target gauge 40 -> stable=True in 25.5s at 40.35
+04:37:20 mark: C cycle 4 down
+04:37:45   leak-down to 0.49 gauge in 25.0s
+04:37:45 mark: C cycle 5 up gauge40
+04:37:55   target gauge 40 -> stable=True in 9.7s at 40.19
+04:38:08 mark: C cycle 5 down
+04:38:32   leak-down to 0.49 gauge in 23.9s
+04:38:32 mark: C cycle 6 up gauge40
+04:38:50   target gauge 40 -> stable=True in 18.5s at 39.75
+04:39:03 mark: C cycle 6 down
+04:39:27   leak-down to 0.49 gauge in 23.9s
+04:39:27 mark: C cycle 7 up gauge40
+04:39:54   target gauge 40 -> stable=True in 27.6s at 40.29
+04:40:07 mark: C cycle 7 down
+04:40:31   leak-down to 0.49 gauge in 24.4s
+04:40:31 mark: C cycle 8 up gauge40
+04:40:52   target gauge 40 -> stable=True in 21.1s at 40.02
+04:41:05 mark: C cycle 8 down
+04:41:28   leak-down to 0.49 gauge in 23.2s
+04:41:28 mark: C cycle 9 up gauge40
+04:41:38   target gauge 40 -> stable=True in 10.4s at 39.81
+04:41:51 mark: C cycle 9 down
+04:42:15   leak-down to 0.49 gauge in 23.9s
+04:42:15 mark: C cycle 10 up gauge40
+04:42:33   target gauge 40 -> stable=True in 18.3s at 39.97
+04:42:46 mark: C cycle 10 down
+04:43:09   leak-down to 0.49 gauge in 23.2s
+04:43:09 mark: D hold baseline 3.5; waiting for the operator to turn compressor OFF
+04:43:09 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.

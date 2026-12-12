@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the paper below."
+title: "Pneumatic Batch Calibration of Textile Pressure Sensor Arrays: data and code"
+type: dataset
+license: MPL-2.0
+repository-code: "https://github.com/uoa-jlab/Archive-of-Pneumatic-Batch-Calibration-of-Textile-Pressure-Sensor-Arrays"
+authors:
+  - family-names: Xu
+    given-names: Ziwen
+    affiliation: University of Aizu
+  - family-names: Aisuwarya
+    given-names: Ratna
+    affiliation: University of Aizu; Andalas University
+  - family-names: Jing
+    given-names: Lei
+    affiliation: University of Aizu
+preferred-citation:
+  type: conference-paper
+  title: "Pneumatic Batch Calibration of Textile Pressure Sensor Arrays: Efficiency and Repeatability"
+  authors:
+    - family-names: Xu
+      given-names: Ziwen
+    - family-names: Aisuwarya
+      given-names: Ratna
+    - family-names: Jing
+      given-names: Lei
+  conference:
+    name: "E-Textiles 2026"
+  year: 2026

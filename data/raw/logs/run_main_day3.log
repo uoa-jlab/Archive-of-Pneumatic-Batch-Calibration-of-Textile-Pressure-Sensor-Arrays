@@ -1,0 +1,386 @@
+18:43:25 mark: DAY3 main run start (correct MPX, Rfb 8.2k, blocks 20+10, L3 install #1)
+18:43:25 mark: L2Br1 start preload=8 seq=2,2.5,3,4,5,6,7,8,9,10.5,12,13.5,15,16.5,18,19,20 down=False dwell=15.0
+18:44:10 mark: L2Br1 preload 1 done
+18:44:53 mark: L2Br1 preload 2 done
+18:45:42 mark: L2Br1 preload 3 done
+18:46:23 mark: L2Br1 preload 4 done
+18:47:01 mark: L2Br1 preload 5 done
+18:47:41 mark: L2Br1 preload 6 done
+18:48:18 mark: L2Br1 preload 7 done
+18:48:51 mark: L2Br1 preload 8 done
+18:49:12 mark: L2Br1 zero before sweep
+18:49:16 mark: L2Br1 hold up 2.0
+18:49:31 mark: L2Br1 end up 2.0
+18:49:34 mark: L2Br1 hold up 2.5
+18:49:49 mark: L2Br1 end up 2.5
+18:49:53 mark: L2Br1 hold up 3.0
+18:50:08 mark: L2Br1 end up 3.0
+18:50:11 mark: L2Br1 hold up 4.0
+18:50:26 mark: L2Br1 end up 4.0
+18:50:29 mark: L2Br1 hold up 5.0
+18:50:44 mark: L2Br1 end up 5.0
+18:50:48 mark: L2Br1 hold up 6.0
+18:51:03 mark: L2Br1 end up 6.0
+18:51:06 mark: L2Br1 hold up 7.0
+18:51:22 mark: L2Br1 end up 7.0
+18:51:24 mark: L2Br1 hold up 8.0
+18:51:40 mark: L2Br1 end up 8.0
+18:51:43 mark: L2Br1 hold up 9.0
+18:51:58 mark: L2Br1 end up 9.0
+18:52:01 mark: L2Br1 hold up 10.5
+18:52:17 mark: L2Br1 end up 10.5
+18:52:19 mark: L2Br1 hold up 12.0
+18:52:35 mark: L2Br1 end up 12.0
+18:52:41 mark: L2Br1 hold up 13.5
+18:52:56 mark: L2Br1 end up 13.5
+18:53:02 mark: L2Br1 hold up 15.0
+18:53:18 mark: L2Br1 end up 15.0
+18:53:23 mark: L2Br1 hold up 16.5
+18:53:38 mark: L2Br1 end up 16.5
+18:53:42 mark: L2Br1 hold up 18.0
+18:53:58 mark: L2Br1 end up 18.0
+18:54:09 mark: L2Br1 hold up 19.0
+18:54:24 mark: L2Br1 end up 19.0
+18:55:09 mark: L2Br1 hold up 20.0
+18:55:24 mark: L2Br1 end up 20.0
+18:55:55 mark: L2Br1 zero after sweep
+18:55:56 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.
+18:58:30 mark: DAY3 main run RESUMED (AC14 back to normal mode); L2B2 with 3 preloads
+18:58:30 mark: L2B2 start preload=3 seq=2,2.5,3,4,5,6,7,8,9,10.5,12,13.5,15,16.5,18,19,20 down=False dwell=15.0
+18:59:01 mark: L2B2 preload 1 done
+18:59:33 mark: L2B2 preload 2 done
+19:00:08 mark: L2B2 preload 3 done
+19:00:28 mark: L2B2 zero before sweep
+19:00:33 mark: L2B2 hold up 2.0
+19:00:48 mark: L2B2 end up 2.0
+19:00:50 mark: L2B2 hold up 2.5
+19:01:05 mark: L2B2 end up 2.5
+19:01:08 mark: L2B2 hold up 3.0
+19:01:23 mark: L2B2 end up 3.0
+19:01:26 mark: L2B2 hold up 4.0
+19:01:41 mark: L2B2 end up 4.0
+19:01:44 mark: L2B2 hold up 5.0
+19:02:00 mark: L2B2 end up 5.0
+19:02:03 mark: L2B2 hold up 6.0
+19:02:19 mark: L2B2 end up 6.0
+19:02:21 mark: L2B2 hold up 7.0
+19:02:37 mark: L2B2 end up 7.0
+19:02:40 mark: L2B2 hold up 8.0
+19:02:55 mark: L2B2 end up 8.0
+19:02:58 mark: L2B2 hold up 9.0
+19:03:13 mark: L2B2 end up 9.0
+19:03:17 mark: L2B2 hold up 10.5
+19:03:32 mark: L2B2 end up 10.5
+19:03:38 mark: L2B2 hold up 12.0
+19:03:53 mark: L2B2 end up 12.0
+19:04:06 mark: L2B2 hold up 13.5
+19:04:22 mark: L2B2 end up 13.5
+19:04:27 mark: L2B2 hold up 15.0
+19:04:42 mark: L2B2 end up 15.0
+19:04:47 mark: L2B2 hold up 16.5
+19:05:02 mark: L2B2 end up 16.5
+19:05:10 mark: L2B2 hold up 18.0
+19:05:25 mark: L2B2 end up 18.0
+19:05:33 mark: L2B2 hold up 19.0
+19:05:48 mark: L2B2 end up 19.0
+19:05:58 mark: L2B2 hold up 20.0
+19:06:13 mark: L2B2 end up 20.0
+19:06:44 mark: L2B2 zero after sweep
+19:06:44 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.
+19:06:44 mark: L2B3 start preload=0 seq=2,2.5,3,4,5,6,7,8,9,10.5,12,13.5,15,16.5,18,19,20 down=False dwell=15.0
+19:06:45 mark: L2B3 ABORT by operator -> baseline
+Traceback (most recent call last):
+  File "scripts/lab_tools/run_sweep.py", line 73, in <module>
+    hold(pcal.PRESSURE_BASELINE_KPA, 20)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/lab_tools/run_sweep.py", line 35, in hold
+    u = pcal.uno(); pcal.safety_check(u, target); time.sleep(pcal.POLL_S)
+                                                  ~~~~~~~~~~^^^^^^^^^^^^^
+KeyboardInterrupt
+19:12:46 mark: DAY3 main run RESUMED after pause (~6 min); L2B3b with 2 preloads @20
+19:12:46 mark: L2B3b start preload=2 seq=2,2.5,3,4,5,6,7,8,9,10.5,12,13.5,15,16.5,18,19,20 down=False dwell=15.0
+19:13:22 mark: L2B3b preload 1 done
+19:13:57 mark: L2B3b preload 2 done
+19:14:17 mark: L2B3b zero before sweep
+19:14:22 mark: L2B3b hold up 2.0
+19:14:37 mark: L2B3b end up 2.0
+19:14:40 mark: L2B3b hold up 2.5
+19:14:55 mark: L2B3b end up 2.5
+19:14:58 mark: L2B3b hold up 3.0
+19:15:13 mark: L2B3b end up 3.0
+19:15:17 mark: L2B3b hold up 4.0
+19:15:32 mark: L2B3b end up 4.0
+19:15:36 mark: L2B3b hold up 5.0
+19:15:52 mark: L2B3b end up 5.0
+19:15:54 mark: L2B3b hold up 6.0
+19:16:10 mark: L2B3b end up 6.0
+19:16:16 mark: L2B3b hold up 7.0
+19:16:31 mark: L2B3b end up 7.0
+19:16:34 mark: L2B3b hold up 8.0
+19:16:50 mark: L2B3b end up 8.0
+19:16:52 mark: L2B3b hold up 9.0
+19:17:08 mark: L2B3b end up 9.0
+19:17:11 mark: L2B3b hold up 10.5
+19:17:26 mark: L2B3b end up 10.5
+19:17:29 mark: L2B3b hold up 12.0
+19:17:45 mark: L2B3b end up 12.0
+19:17:55 mark: L2B3b hold up 13.5
+19:18:11 mark: L2B3b end up 13.5
+19:18:16 mark: L2B3b hold up 15.0
+19:18:31 mark: L2B3b end up 15.0
+19:18:53 mark: L2B3b hold up 16.5
+19:19:08 mark: L2B3b end up 16.5
+19:19:22 mark: L2B3b hold up 18.0
+19:19:38 mark: L2B3b end up 18.0
+19:19:46 mark: L2B3b hold up 19.0
+19:20:01 mark: L2B3b end up 19.0
+19:20:06 mark: L2B3b hold up 20.0
+19:20:22 mark: L2B3b end up 20.0
+19:20:53 mark: L2B3b zero after sweep
+19:20:53 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.
+19:20:53 mark: L2B4 start preload=0 seq=2,2.5,3,4,5,6,7,8,9,10.5,12,13.5,15,16.5,18,19,20 down=False dwell=15.0
+19:21:14 mark: L2B4 zero before sweep
+19:21:18 mark: L2B4 hold up 2.0
+19:21:34 mark: L2B4 end up 2.0
+19:21:40 mark: L2B4 hold up 2.5
+19:21:55 mark: L2B4 end up 2.5
+19:21:59 mark: L2B4 hold up 3.0
+19:22:14 mark: L2B4 end up 3.0
+19:22:18 mark: L2B4 hold up 4.0
+19:22:33 mark: L2B4 end up 4.0
+19:22:36 mark: L2B4 hold up 5.0
+19:22:51 mark: L2B4 end up 5.0
+19:22:55 mark: L2B4 hold up 6.0
+19:23:10 mark: L2B4 end up 6.0
+19:23:13 mark: L2B4 hold up 7.0
+19:23:28 mark: L2B4 end up 7.0
+19:23:32 mark: L2B4 hold up 8.0
+19:23:47 mark: L2B4 end up 8.0
+19:23:51 mark: L2B4 hold up 9.0
+19:24:06 mark: L2B4 end up 9.0
+19:24:09 mark: L2B4 hold up 10.5
+19:24:25 mark: L2B4 end up 10.5
+19:24:30 mark: L2B4 hold up 12.0
+19:24:46 mark: L2B4 end up 12.0
+19:24:50 mark: L2B4 hold up 13.5
+19:25:05 mark: L2B4 end up 13.5
+19:25:11 mark: L2B4 hold up 15.0
+19:25:27 mark: L2B4 end up 15.0
+19:25:33 mark: L2B4 hold up 16.5
+19:25:48 mark: L2B4 end up 16.5
+19:25:54 mark: L2B4 hold up 18.0
+19:26:10 mark: L2B4 end up 18.0
+19:26:16 mark: L2B4 hold up 19.0
+19:26:31 mark: L2B4 end up 19.0
+19:26:55 mark: L2B4 hold up 20.0
+19:27:10 mark: L2B4 end up 20.0
+19:27:41 mark: L2B4 zero after sweep
+19:27:41 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.
+19:27:41 mark: L2B5 start preload=0 seq=2,2.5,3,4,5,6,7,8,9,10.5,12,13.5,15,16.5,18,19,20 down=False dwell=15.0
+19:28:02 mark: L2B5 zero before sweep
+19:28:07 mark: L2B5 hold up 2.0
+19:28:22 mark: L2B5 end up 2.0
+19:28:25 mark: L2B5 hold up 2.5
+19:28:41 mark: L2B5 end up 2.5
+19:28:43 mark: L2B5 hold up 3.0
+19:28:58 mark: L2B5 end up 3.0
+19:29:01 mark: L2B5 hold up 4.0
+19:29:17 mark: L2B5 end up 4.0
+19:29:21 mark: L2B5 hold up 5.0
+19:29:36 mark: L2B5 end up 5.0
+19:29:39 mark: L2B5 hold up 6.0
+19:29:54 mark: L2B5 end up 6.0
+19:29:57 mark: L2B5 hold up 7.0
+19:30:12 mark: L2B5 end up 7.0
+19:30:16 mark: L2B5 hold up 8.0
+19:30:31 mark: L2B5 end up 8.0
+19:30:34 mark: L2B5 hold up 9.0
+19:30:49 mark: L2B5 end up 9.0
+19:30:52 mark: L2B5 hold up 10.5
+19:31:08 mark: L2B5 end up 10.5
+19:31:14 mark: L2B5 hold up 12.0
+19:31:29 mark: L2B5 end up 12.0
+19:31:40 mark: L2B5 hold up 13.5
+19:31:56 mark: L2B5 end up 13.5
+19:32:02 mark: L2B5 hold up 15.0
+19:32:17 mark: L2B5 end up 15.0
+19:32:21 mark: L2B5 hold up 16.5
+19:32:36 mark: L2B5 end up 16.5
+19:32:39 mark: L2B5 hold up 18.0
+19:32:55 mark: L2B5 end up 18.0
+19:33:04 mark: L2B5 hold up 19.0
+19:33:19 mark: L2B5 end up 19.0
+19:33:29 mark: L2B5 hold up 20.0
+19:33:45 mark: L2B5 end up 20.0
+19:34:16 mark: L2B5 zero after sweep
+19:34:16 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.
+19:34:16 mark: HYB start preload=0 seq=3,5,8,12,16,20 down=True dwell=15.0
+19:34:36 mark: HYB zero before sweep
+19:34:42 mark: HYB hold up 3.0
+19:34:57 mark: HYB end up 3.0
+19:35:01 mark: HYB hold up 5.0
+19:35:16 mark: HYB end up 5.0
+19:35:21 mark: HYB hold up 8.0
+19:35:36 mark: HYB end up 8.0
+19:35:43 mark: HYB hold up 12.0
+19:35:58 mark: HYB end up 12.0
+19:36:08 mark: HYB hold up 16.0
+19:36:24 mark: HYB end up 16.0
+19:36:32 mark: HYB hold up 20.0
+19:36:47 mark: HYB end up 20.0
+19:36:53 mark: HYB hold down 16.0
+19:37:09 mark: HYB end down 16.0
+19:37:12 mark: HYB hold down 12.0
+19:37:27 mark: HYB end down 12.0
+19:37:31 mark: HYB hold down 8.0
+19:37:46 mark: HYB end down 8.0
+19:37:51 mark: HYB hold down 5.0
+19:38:06 mark: HYB end down 5.0
+19:38:10 mark: HYB hold down 3.0
+19:38:25 mark: HYB end down 3.0
+19:38:51 mark: HYB zero after sweep
+19:38:52 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.
+19:38:58 mark: CRB10 creep start 10.0
+19:43:58 mark: CRB10 creep end
+19:44:12 mark: CRB10 recovery start
+19:49:12 mark: CRB10 recovery end
+19:49:12 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.
+19:49:12 mark: DAY3 PAUSE flag before CRB20
+PAUSED_BEFORE CRB20
+19:52:36 mark: DAY3 RESUMED after backend redeploy + AC14 OTA v1.5.1 (calibration disabled, output_mode raw); L2B6 post-OTA check with 2 preloads @20
+19:52:37 mark: L2B6 start preload=2 seq=2,2.5,3,4,5,6,7,8,9,10.5,12,13.5,15,16.5,18,19,20 down=False dwell=15.0
+19:53:14 mark: L2B6 preload 1 done
+19:53:43 mark: L2B6 preload 2 done
+19:54:03 mark: L2B6 zero before sweep
+19:54:08 mark: L2B6 hold up 2.0
+19:54:23 mark: L2B6 end up 2.0
+19:54:26 mark: L2B6 hold up 2.5
+19:54:42 mark: L2B6 end up 2.5
+19:54:45 mark: L2B6 hold up 3.0
+19:55:00 mark: L2B6 end up 3.0
+19:55:03 mark: L2B6 hold up 4.0
+19:55:19 mark: L2B6 end up 4.0
+19:55:21 mark: L2B6 hold up 5.0
+19:55:37 mark: L2B6 end up 5.0
+19:55:40 mark: L2B6 hold up 6.0
+19:55:55 mark: L2B6 end up 6.0
+19:55:58 mark: L2B6 hold up 7.0
+19:56:14 mark: L2B6 end up 7.0
+19:56:16 mark: L2B6 hold up 8.0
+19:56:32 mark: L2B6 end up 8.0
+19:56:37 mark: L2B6 hold up 9.0
+19:56:52 mark: L2B6 end up 9.0
+19:56:58 mark: L2B6 hold up 10.5
+Traceback (most recent call last):
+  File "<python>/lib/python3.14/urllib/request.py", line 1321, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+              encode_chunked=req.has_header('Transfer-encoding'))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>/lib/python3.14/http/client.py", line 1367, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>/lib/python3.14/http/client.py", line 1413, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>/lib/python3.14/http/client.py", line 1362, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>/lib/python3.14/http/client.py", line 1122, in _send_output
+    self.send(msg)
+    ~~~~~~~~~^^^^^
+  File "<python>/lib/python3.14/http/client.py", line 1066, in send
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "<python>/lib/python3.14/http/client.py", line 1032, in connect
+    self.sock = self._create_connection(
+                ~~~~~~~~~~~~~~~~~~~~~~~^
+        (self.host,self.port), self.timeout, self.source_address)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>/lib/python3.14/socket.py", line 874, in create_connection
+    raise exceptions[0]
+  File "<python>/lib/python3.14/socket.py", line 859, in create_connection
+    sock.connect(sa)
+    ~~~~~~~~~~~~^^^^
+TimeoutError: timed out
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "scripts/lab_tools/run_sweep.py", line 76, in <module>
+    step(g, "up")
+    ~~~~^^^^^^^^^
+  File "scripts/lab_tools/run_sweep.py", line 63, in step
+    hold(target, A.dwell)
+    ~~~~^^^^^^^^^^^^^^^^^
+  File "scripts/lab_tools/run_sweep.py", line 35, in hold
+    u = pcal.uno(); pcal.safety_check(u, target); time.sleep(pcal.POLL_S)
+  File "scripts/lab_tools/pcal.py", line 33, in uno
+    return _req("GET", "/api/v1/readings/all")["uno"]
+           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "scripts/lab_tools/pcal.py", line 28, in _req
+    with urllib.request.urlopen(r, timeout=5) as resp:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "<python>/lib/python3.14/urllib/request.py", line 187, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "<python>/lib/python3.14/urllib/request.py", line 487, in open
+    response = self._open(req, data)
+  File "<python>/lib/python3.14/urllib/request.py", line 504, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+                              '_open', req)
+  File "<python>/lib/python3.14/urllib/request.py", line 464, in _call_chain
+    result = func(*args)
+  File "<python>/lib/python3.14/urllib/request.py", line 1350, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python>/lib/python3.14/urllib/request.py", line 1324, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error timed out>
+20:03:09 mark: DAY3 RESUMED after Pi power-cycle; compressor ON; L2B6b post-OTA check with 2 preloads @20
+20:03:09 mark: L2B6b start preload=2 seq=2,2.5,3,4,5,6,7,8,9,10.5,12,13.5,15,16.5,18,19,20 down=False dwell=15.0
+20:03:56 mark: L2B6b preload 1 done
+20:04:35 mark: L2B6b preload 2 done
+20:04:55 mark: L2B6b zero before sweep
+20:05:00 mark: L2B6b hold up 2.0
+20:05:15 mark: L2B6b end up 2.0
+20:05:17 mark: L2B6b hold up 2.5
+20:05:32 mark: L2B6b end up 2.5
+20:05:34 mark: L2B6b hold up 3.0
+20:05:50 mark: L2B6b end up 3.0
+20:05:55 mark: L2B6b hold up 4.0
+20:06:10 mark: L2B6b end up 4.0
+20:06:13 mark: L2B6b hold up 5.0
+20:06:28 mark: L2B6b end up 5.0
+20:06:31 mark: L2B6b hold up 6.0
+20:06:46 mark: L2B6b end up 6.0
+20:06:50 mark: L2B6b hold up 7.0
+20:07:05 mark: L2B6b end up 7.0
+20:07:08 mark: L2B6b hold up 8.0
+20:07:23 mark: L2B6b end up 8.0
+20:07:26 mark: L2B6b hold up 9.0
+20:07:42 mark: L2B6b end up 9.0
+20:07:45 mark: L2B6b hold up 10.5
+20:08:00 mark: L2B6b end up 10.5
+20:08:03 mark: L2B6b hold up 12.0
+20:08:19 mark: L2B6b end up 12.0
+20:08:27 mark: L2B6b hold up 13.5
+20:08:42 mark: L2B6b end up 13.5
+20:08:46 mark: L2B6b hold up 15.0
+20:09:01 mark: L2B6b end up 15.0
+20:09:13 mark: L2B6b hold up 16.5
+20:09:28 mark: L2B6b end up 16.5
+20:09:39 mark: L2B6b hold up 18.0
+20:09:54 mark: L2B6b end up 18.0
+20:10:02 mark: L2B6b hold up 19.0
+20:10:18 mark: L2B6b end up 19.0
+20:10:25 mark: L2B6b hold up 20.0
+20:10:41 mark: L2B6b end up 20.0
+20:11:12 mark: L2B6b zero after sweep
+20:11:12 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.
+20:11:26 mark: CRB20 creep start 20.0
+20:16:26 mark: CRB20 creep end
+20:16:42 mark: CRB20 recovery start
+20:21:43 mark: CRB20 recovery end
+20:21:43 DONE: holding baseline. Next: operator turns compressor OFF, then pcal residual_test.
+ALL_DONE
